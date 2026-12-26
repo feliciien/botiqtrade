@@ -3,7 +3,6 @@ export const navItems = [
   { label: "Risk", href: "/risk-governance" },
   { label: "Research", href: "/research-validation" },
   { label: "Partners", href: "/partners" },
-  { label: "Investors", href: "/investors" },
 ];
 
 export const operatingPrinciples = [

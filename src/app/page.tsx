@@ -42,12 +42,6 @@ export default function Home() {
               Partner with BoltIQ
             </Link>
             <Link
-              href="/investors"
-              className="rounded-full border border-white/35 px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-white/10"
-            >
-              Request investor brief
-            </Link>
-            <Link
               href="/research-validation"
               className="rounded-full border border-white/20 px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-white/10"
             >
@@ -164,7 +158,7 @@ export default function Home() {
             </h2>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-300">
               BoltIQ is open to technical partnerships, audit and reporting pilots,
-              investor conversations, and strategic product discussions where measurable
+              and strategic product discussions where measurable
               value and clear boundaries come first.
             </p>
           </div>
@@ -174,12 +168,6 @@ export default function Home() {
               href="/partners"
             >
               Start a technical-fit pilot
-            </Link>
-            <Link
-              className="rounded-full border border-white/25 px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-white/10"
-              href="/investors"
-            >
-              Request the investor data room
             </Link>
           </div>
         </div>
