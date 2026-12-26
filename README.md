@@ -20,7 +20,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - `/risk-governance` - prop-firm and account protection posture
 - `/research-validation` - offline mining, smoke, no-go, and promotion gates
 - `/partners` - sanitized technical-fit pilot model
-- `/investors` - investor/data-room positioning
 - `/legal-disclaimer` - financial-advice and simulated-performance boundaries
 
 ## Positioning Rules
